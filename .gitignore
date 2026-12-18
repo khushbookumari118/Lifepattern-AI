@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+venv/
+
+# Secrets & local database
+.env
+data/lifepattern.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
